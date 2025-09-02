@@ -1,0 +1,15 @@
+ID:1, Position:1759
+ID:2, Position:2334
+ID:3, Position:1618
+ID:4, Position:2491
+ID:5, Position:2373
+ID:6, Position:1825
+ID:7, Position:2040
+ID:8, Position:2030
+ID:9, Position:2046
+ID:11, Position:1255
+ID:13, Position:3482
+ID:15, Position:2872
+ID:17, Position:2080
+ID:19, Position:2051
+ID:20, Position:2164
